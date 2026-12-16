@@ -1,0 +1,25 @@
+HTTrack3.52-0 launched on Wed, 16 Dec 2026 18:02:19 at https://wisvox.online/ +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2%f#f -F "Mozilla/5.0 (compatible; HTTrack/3.x; +https://www.httrack.com/)" -%F "<!-- Mirrored from {url} by HTTrack Website Copier/3.x [XR&CO], {date} -->" -%l "en, *" https://wisvox.online/ -O1 "C:\My Web Sites\موقع سسسس" +*.png +*.gif +*.jpg +*.jpeg +*.webp +*.avif +*.svg +*.css +*.js +*.woff2 +*.woff +*.ttf +*.otf +*.mp4 +*.webm -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+18:02:20	Info: 	Note: due to https://wisvox.online remote robots.txt rules, links beginning with these path will be forbidden: /api/ (see in the options to disable this)
+18:03:15	Warning: 	Moved Permanently for wisvox.online/robots.txt
+18:03:15	Warning: 	Warning moved treated for wisvox.online/robots.txt (real one is https://wisvox.online/robots.txt)
+18:03:15	Warning: 	Moved Permanently for wisvox.online/en/
+18:03:15	Warning: 	Redirect to a same-file alias, fetching real content: wisvox.online/en/ -> https://wisvox.online/en/
+18:03:15	Warning: 	Warning moved treated for wisvox.online/en/ (real one is https://wisvox.online/en/)
+18:03:24	Warning: 	Moved Permanently for wisvox.online/?lang=ar
+18:03:24	Warning: 	Redirect to a same-file alias, fetching real content: wisvox.online/?lang=ar -> https://wisvox.online/?lang=ar
+18:03:24	Warning: 	Warning moved treated for wisvox.online/?lang=ar (real one is https://wisvox.online/?lang=ar)
+18:03:24	Error: 	"Not Found" (404) at link https://cdn.discordapp.com/avatars/450678465293713419/0cfc187e875bd177b7aadb98161106ae.png (from https://wisvox.online/)
+18:03:24	Error: 	"Not Found" (404) at link https://cdn.discordapp.com/avatars/1185720755997126706/11d264d6e94f33180e31fe2c9201d0ae.png (from https://wisvox.online/)
+18:03:24	Error: 	"Not Found" (404) at link https://cdn.discordapp.com/avatars/1557161639567032334/50a604178e847e100aa475c3abb55d2b.png (from https://wisvox.online/)
+18:03:24	Error: 	"Not Found" (404) at link https://cdn.discordapp.com/avatars/1219299588402577532/a8b92eb5780060e4667156c5a245fe6b.png (from https://wisvox.online/)
+18:03:36	Info: 	Note: due to https://wisvox.online remote robots.txt rules, links beginning with these path will be forbidden: /api/ (see in the options to disable this)
+
+HTTrack Website Copier/3.52-0 mirror complete in 1 minutes 17 seconds : 99 links scanned, 90 files written (3976759 bytes overall) [1743117 bytes received at 22637 bytes/sec], 2785446 bytes transferred using HTTP compression in 52 files, ratio 13%, 1.3 requests per connection
+(4 errors, 8 warnings, 2 messages)
