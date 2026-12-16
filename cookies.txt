@@ -1,7 +1,0 @@
-# Netscape HTTP Cookie File
-# Written by HTTrack Website Copier
-#HttpOnly_.discordapp.com	TRUE	/	TRUE	1797435170	__cf_bm	v9b7vApRQb63Gpk2UELrRy6znjs9_5HthLCMu9dxlcQ-1797433370.9612846-1.0.1.1-6AbwIs5tY53Vdyr0Euga7zuMns2hv4c8iw6lQDl5sivf1Rtd40Lxaz98FPnHjt8mXkRTMXuFQYP7JuZjj9UhRIgprgKu39StXrK5FvpdrJs44ZXhTBShw9XFFhiXUJFu
-wisvox.online	FALSE	/	FALSE	1828969401	wisvox_lang	ar
-wisvox.online	FALSE	/	FALSE	1828969401	lang	ar
-wisvox.online	FALSE	/	TRUE	0	XSRF-TOKEN	752ffc26899fca1da42301fff2a9a4b3021d37479329bb080c43e4ba7c60664b
-#HttpOnly_wisvox.online	FALSE	/	TRUE	1797519811	session	.eJw9jE2LwjAUAP_LOwumSWwbjx56lUWFFVnCS_pet2w3XfJxEPG_G1jwNsPAPMD-UfzFQCHDPsdCG0DOFO2yTnOwkcY5kq8Ntqm45OPsCDbgU2Sb1x8KtXQ7yexl2xvDHpsRtVSiYWaJBrVTQjaj6nRnlDTOiV54rUg77Hwr2la7-lswTPVUd_9ccKK3rx6Xt61Y8rdNGTMl2N_gcjwfh6Ec9NRfL-fPU-Yo7h_w9XwBpA1FgQ.ayKoQw.m4YR-Iqe0nM1XvuRvnJ9NI2kIdA
